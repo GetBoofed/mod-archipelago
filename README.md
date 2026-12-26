@@ -13,7 +13,7 @@ This module was built and tested on Linux and a Docker install of AzerothCore. P
 Just like a normal module.
 ```
 cd azerothcore-wotlk/modules
-git clone 
+git clone https://github.com/GetBoofed/mod-archipelago.git
 ```
 
 This module was tested in a normal AzerothCore install and a PlayerBots install.
