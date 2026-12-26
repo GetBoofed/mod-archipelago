@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS Archipelago_Players(
+    `guid` INT unsigned NOT NULL DEFAULT '0',
+    `uk_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `nex_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `an_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `ak_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `dt_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `vh_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `gun_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `hos_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `cos_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `ocu_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `up_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `hol_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `fos_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `totc_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `pos_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `hor_unlock` tinyint unsigned NOT NULL DEFAULT '0',
+    `has_won` tinyint unsigned NOT NULL DEFAULT '0',
+    PRIMARY KEY(`guid`)
+);

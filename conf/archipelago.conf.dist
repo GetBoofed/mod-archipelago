@@ -1,0 +1,26 @@
+#
+# Copyright (C) 2016+ AzerothCore <www.azerothcore.org>, released under GNU AGPL v3 license: https://github.com/azerothcore/azerothcore-wotlk/blob/master/LICENSE-AGPL3
+#
+
+[worldserver]
+
+########################################
+# Archipelago module configuration
+########################################
+#
+#    Archipelago.Enable
+#        Description: Enable Archipelago Module
+#        Default:     0 - Disabled
+#                     1 - Enabled
+#
+
+Archipelago.Enable = 1
+
+#
+#    Archipelago.Docker
+#        Description: Set this to 1 if you are running AzerothcCore through Docker
+#        Default:     0 - Native
+#                     1 - Docker
+#
+
+Archipelago.Docker = 0
